@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f6fa;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .columns {
+      display: flex;
+      gap: 40px;
+      margin-left: 50px;
+    }
+
+    .columns span {
+      font-weight: 600;
+      color: #333;
+      position: relative;
+    }
+
+    .columns span::before {
+      content: "··";
+      color: #ccc;
+      font-weight: bold;
+      margin-right: 10px;
+      position: relative;
+      top: -2px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #6366f1;
+    }
+
+    .plus {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px dashed #aaa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #aaa;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Homepage Design</div>
+    
+    <div class="actions">
+      <div class="circle"></div>
+      <div class="circle"></div>
+      <div class="circle"></div>
+      <div class="plus">+</div>
+    </div>
+  </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage Design</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eaf0fa;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      width: 80%;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .column {
+      background: #eaf0fa;
+      padding: 15px;
+      border-radius: 10px;
+      min-height: 50px;
+    }
+
+    .column h2 {
+      font-size: 16px;
+      margin-bottom: 15px;
+      color: #333;
+      width: 115px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .copywriting { background: #d8b4fe; }
+    .ui-design   { background: #93c5fd; }
+    .illustration{ background: #a7f3d0; }
+
+    .card p {
+      font-size: 14px;
+      margin: 0 0 10px 0;
+      color: #333;
+      width: 75%;
+    }
+
+    .meta {
+      display: flex;
+      justify-content:space-between;
+      font-size: 12px;
+      color: #777;width: 100%;
+    }
+    .Benny1{
+        float: right;
+        display: flex;
+        font-size: 26px;
+    }
+    .circle1{
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #6366f1;
+        justify-content: space-between;
+        margin-left: 40%;
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <!-- Task Ready -->
+    <div class="column">
+        <div>
+            <div class="Benny1">...</div>
+        </div>
+      <h2>Task Ready</h2>
+      <div class="card">
+        <div>
+           <span class="tag copywriting">Copywriting</span>
+           <div class="Benny1">...</div> 
+        </div>
+        
+        <p>Konsep hero title yang menarik</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 3 · &#x1F4CE; 7</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+            <span class="tag ui-design">UI Design</span>
+            <div class="Benny1">...</div>
+        </div>
+        <p>Icon di section our services</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 2 · &#x1F4CE; 5</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- In Progress -->
+    <div class="column">
+        <div>
+            <div class="Benny1">...</div>
+        </div>
+      <h2>In Progress</h2>
+      <div class="card">
+        <div>
+            <span class="tag ui-design">UI Design</span>
+            <div class="Benny1">...</div>
+        </div>
+        
+        <p>Replace lorem ipsum text in the final designs</p>
+        <div class="meta"><span>&#9873 Nov 24</span><span>&#128489; 5 · &#x1F4CE; 5</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+            <span class="tag illustration">illustration</span>
+            <div class="Benny1">...</div>
+        </div>
+    
+        <p>Create and generate the custom SVG illustrations.</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 8 · &#x1F4CE; 7</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Needs Review -->
+    <div class="column">
+        <div>
+            <div class="Benny1">...</div>
+        </div>
+      <h2 >Needs Review</h2>
+      <div class="card">
+        <div>
+            <span class="tag copywriting">Copywriting</span>
+            <div class="Benny1">...</div>
+        </div>
+        <p>Check the company we copied doesn't think we copied them.</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 4 · &#x1F4CE; 0</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+            <span class="tag ui-design">UI Design</span>
+            <div class="Benny1">...</div>
+        </div>
+        <p>Design the about page.</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 0 · &#x1F4CE; 5</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Done -->
+    <div class="column">
+        <div>
+            <div class="Benny1">...</div>
+        </div>
+        <h2>Done</h2>
+      <div class="card">
+        <div>
+            <span class="tag ui-design">UI Design</span>
+            <div class="Benny1">...</div>
+        </div>
+        <p>Send Advert illustrations over to production company</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 12 · &#x1F4CE; 5</span>
+        <div class="circle1"></div>
+        
+        </div>
+    </div>
+    <div class="card">
+        <div>
+            <span class="tag illustration">Illustration</span>
+            <div class="Benny1">...</div>
+        </div>
+        <p>Dawn wants to move the text 3px to the right.</p>
+        <div class="meta"><span>&#9873Nov 24</span><span>&#128489; 3 · &#x1F4CE; 7</span>
+        <div class="circle1"></div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
